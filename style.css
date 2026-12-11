@@ -142,3 +142,4 @@ img{max-width:100%;height:auto}
 .ecran figcaption{color:var(--doux);margin-top:10px;font-size:.95rem}
 .telephones{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;margin-top:40px}.telephones figure{width:min(280px,100%)}
 .logo-bloc img{display:block;width:min(420px,100%);border-radius:28px}
+.etapes{margin:0 0 28px 22px;display:grid;gap:10px;max-width:62ch}

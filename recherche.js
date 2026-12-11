@@ -163,5 +163,10 @@ window.INDEX=[
 "Confidentialité",
 "confidentialite.html",
 "Confidentialité du site de l'Équipe Meurphy. "
+],
+[
+"Télécharger Brazza-Market",
+"telecharger.html",
+"application apk android windows exe installer"
 ]
 ];

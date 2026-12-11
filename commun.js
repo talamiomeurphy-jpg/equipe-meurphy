@@ -1,6 +1,6 @@
 // En-tête, menus, pied de page et recherche : modifiez-les ici, toutes les pages suivent.
 const MENUS = {
-  'Projets': [['Tous les projets','projets.html'],['Brazza-Market','brazza-market.html'],['Lamio Melody','lamio-melody.html'],['TakiDoc','takidoc.html']],
+  'Projets': [['Tous les projets','projets.html'],['Brazza-Market','brazza-market.html'],['Lamio Melody','lamio-melody.html'],['Télécharger l\'application','telecharger.html'],['TakiDoc','takidoc.html']],
   'Services': [['Tous les services','services.html'],['Sites web','service-sites.html'],['Applications web','service-applications.html'],['Identité et design','service-design.html'],['Chansons sur mesure','service-chansons.html']],
   'Studio': [['Qui sommes-nous','studio.html'],['Actualités','actualites.html'],['Nous rejoindre','carrieres.html']],
   'Aide': [["Centre d'aide",'aide.html'],['Brazza-Market','aide-brazza-market.html'],['Lamio Melody','aide-lamio-melody.html'],['Commander un projet','aide-commander.html']]
