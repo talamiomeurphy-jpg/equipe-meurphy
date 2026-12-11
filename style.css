@@ -143,3 +143,7 @@ img{max-width:100%;height:auto}
 .telephones{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;margin-top:40px}.telephones figure{width:min(280px,100%)}
 .logo-bloc img{display:block;width:min(420px,100%);border-radius:28px}
 .etapes{margin:0 0 28px 22px;display:grid;gap:10px;max-width:62ch}
+.citation{margin:90px 5vw 0;padding:50px;border-radius:28px;background:#0e2e26;text-align:center}
+.citation p{font:500 clamp(1.3rem,3vw,2.1rem)/1.4 var(--titre)}.citation cite{display:block;margin-top:20px;color:var(--mangue);font-style:normal}
+.frise{list-style:none;border-left:2px solid var(--mangue);display:grid;gap:34px}.frise li{padding-left:28px;max-width:62ch}.frise time{color:var(--mangue);font-weight:700}
+.tete+.equipe{margin-top:0}

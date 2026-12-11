@@ -22,7 +22,7 @@ window.INDEX=[
 [
 "TakiDoc",
 "takidoc.html",
-"TakiDoc, le prochain projet de l'Équipe Meurphy. "
+"TakiDoc bientôt disponible"
 ],
 [
 "Services",
@@ -77,7 +77,7 @@ window.INDEX=[
 [
 "Est-ce gratuit ?",
 "aide-brazza-market.html#q2",
-"Brazza-Market Oui, l'inscription et le référencement sont gratuits, sans commission."
+"Brazza-Market gratuit payant tarif offres facultatives commission"
 ],
 [
 "Comment référencer ma boutique ?",
@@ -168,5 +168,20 @@ window.INDEX=[
 "Télécharger Brazza-Market",
 "telecharger.html",
 "application apk android windows exe installer"
+],
+[
+"Comment obtenir le badge « Vendeur vérifié » ?",
+"aide-brazza-market.html#q6",
+"Brazza-Market Faites la demande depuis « Ma boutique » : un message WhatsApp est préparé. Le badge est attribué après une visite de la boutique."
+],
+[
+"Combien de produits puis-je présenter ?",
+"aide-brazza-market.html#q7",
+"Brazza-Market Jusqu'à 3 produits dans la version gratuite, avec nom, photo et prix facultatif."
+],
+[
+"Quand mon avis apparaît-il ?",
+"aide-brazza-market.html#q8",
+"Brazza-Market Après validation par la modération."
 ]
 ];
