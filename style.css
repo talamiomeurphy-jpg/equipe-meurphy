@@ -147,3 +147,4 @@ img{max-width:100%;height:auto}
 .citation p{font:500 clamp(1.3rem,3vw,2.1rem)/1.4 var(--titre)}.citation cite{display:block;margin-top:20px;color:var(--mangue);font-style:normal}
 .frise{list-style:none;border-left:2px solid var(--mangue);display:grid;gap:34px}.frise li{padding-left:28px;max-width:62ch}.frise time{color:var(--mangue);font-weight:700}
 .tete+.equipe{margin-top:0}
+.appel{margin:-16px 0 28px;font-size:1.2rem;max-width:52ch}
