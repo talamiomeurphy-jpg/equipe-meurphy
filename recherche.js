@@ -1,0 +1,167 @@
+window.INDEX=[
+[
+"Accueil",
+"index.html",
+"L'Équipe Meurphy crée des sites, des applications et des services numériques à Brazzaville : Brazza-Market, Lamio Melody et bientôt TakiDoc. "
+],
+[
+"Nos projets",
+"projets.html",
+"Les plateformes créées par l'Équipe Meurphy à Brazzaville. "
+],
+[
+"Brazza-Market",
+"brazza-market.html",
+"Brazza-Market, l'annuaire digital gratuit des commerces de Brazzaville. "
+],
+[
+"Lamio Melody",
+"lamio-melody.html",
+"Lamio Melody : une chanson personnalisée à son nom, depuis Brazzaville. "
+],
+[
+"TakiDoc",
+"takidoc.html",
+"TakiDoc, le prochain projet de l'Équipe Meurphy. "
+],
+[
+"Services",
+"services.html",
+"Sites web, applications, design et chansons sur mesure à Brazzaville. "
+],
+[
+"Sites web",
+"service-sites.html",
+"Un site clair, rapide et agréable sur téléphone. "
+],
+[
+"Applications web",
+"service-applications.html",
+"Quand un site ne suffit plus. "
+],
+[
+"Identité et design",
+"service-design.html",
+"Pour que l'on vous reconnaisse. "
+],
+[
+"Chansons sur mesure",
+"service-chansons.html",
+"Avec Lamio Melody. "
+],
+[
+"Le studio",
+"studio.html",
+"Qui est l'Équipe Meurphy, studio numérique à Brazzaville. Meurphy TALAMIO équipe M à propos"
+],
+[
+"Actualités",
+"actualites.html",
+"Les nouvelles de l'Équipe Meurphy. "
+],
+[
+"Nous rejoindre",
+"carrieres.html",
+"Rejoindre l'Équipe Meurphy. "
+],
+[
+"Centre d'aide",
+"aide.html",
+"Réponses sur Brazza-Market, Lamio Melody et nos services. "
+],
+[
+"C'est quoi Brazza-Market ?",
+"aide-brazza-market.html#q1",
+"Brazza-Market L'annuaire digital des commerces locaux de Brazzaville. La plateforme ne vend pas de produits."
+],
+[
+"Est-ce gratuit ?",
+"aide-brazza-market.html#q2",
+"Brazza-Market Oui, l'inscription et le référencement sont gratuits, sans commission."
+],
+[
+"Comment référencer ma boutique ?",
+"aide-brazza-market.html#q3",
+"Brazza-Market Créez un compte « Vendeur », ouvrez « Ma boutique » et remplissez les 6 étapes."
+],
+[
+"Comment contacter un vendeur ?",
+"aide-brazza-market.html#q4",
+"Brazza-Market Depuis sa fiche : WhatsApp, appel ou SMS."
+],
+[
+"Comment supprimer mon compte ?",
+"aide-brazza-market.html#q5",
+"Brazza-Market Suivez la page de suppression du compte."
+],
+[
+"Aide Brazza-Market",
+"aide-brazza-market.html",
+"Questions fréquentes : Brazza-Market "
+],
+[
+"Combien coûte une chanson ?",
+"aide-lamio-melody.html#q1",
+"Lamio Melody 1 500, 3 000 ou 5 000 FCFA selon la formule."
+],
+[
+"En combien de temps est-elle prête ?",
+"aide-lamio-melody.html#q2",
+"Lamio Melody En 24 à 72 heures. La formule Prestige passe en priorité."
+],
+[
+"Comment payer ?",
+"aide-lamio-melody.html#q3",
+"Lamio Melody Après confirmation sur WhatsApp : Airtel Money, MTN MoMo ou en main propre à Brazzaville."
+],
+[
+"Que vais-je recevoir ?",
+"aide-lamio-melody.html#q4",
+"Lamio Melody Un fichier MP3, avec une pochette selon la formule."
+],
+[
+"Ma vie privée est-elle respectée ?",
+"aide-lamio-melody.html#q5",
+"Lamio Melody On chante le nom, on ne raconte pas votre vie. Ce que vous demandez de ne pas dire reste secret."
+],
+[
+"Aide Lamio Melody",
+"aide-lamio-melody.html",
+"Questions fréquentes : Lamio Melody "
+],
+[
+"Comment commander un site ou une application ?",
+"aide-commander.html#q1",
+"Commander un projet Remplissez le formulaire de contact : WhatsApp s'ouvre avec votre message."
+],
+[
+"Comment se déroule un projet ?",
+"aide-commander.html#q2",
+"Commander un projet On écoute, on dessine, on construit une version de test, puis on met en ligne."
+],
+[
+"Combien cela coûte-t-il ?",
+"aide-commander.html#q3",
+"Commander un projet Le prix dépend du besoin. Décrivez-le et demandez un devis."
+],
+[
+"Aide Commander un projet",
+"aide-commander.html",
+"Questions fréquentes : Commander un projet "
+],
+[
+"Contact",
+"contact.html",
+"Contacter l'Équipe Meurphy à Brazzaville par WhatsApp ou e-mail. WhatsApp téléphone email devis"
+],
+[
+"Mentions légales",
+"mentions-legales.html",
+"Mentions légales du site de l'Équipe Meurphy. "
+],
+[
+"Confidentialité",
+"confidentialite.html",
+"Confidentialité du site de l'Équipe Meurphy. "
+]
+];

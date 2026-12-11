@@ -4,14 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Équipe Meurphy | Studio numérique à Brazzaville</title>
-<meta name="description" content="L'Équipe Meurphy crée des sites, des applications et des expériences numériques à Brazzaville : Brazza-Market, Lamio Melody et bientôt TakiDoc.">
-<meta name="author" content="Meurphy TALAMIO">
+<meta name="description" content="L'Équipe Meurphy crée des sites, des applications et des services numériques à Brazzaville : Brazza-Market, Lamio Melody et bientôt TakiDoc.">
 <link rel="canonical" href="https://equipe-meurphy.cg/">
-<meta name="theme-color" content="#130d33">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_CG">
-<meta property="og:title" content="Équipe Meurphy, studio numérique à Brazzaville">
-<meta property="og:description" content="Les créateurs de Brazza-Market et Lamio Melody.">
+<meta name="theme-color" content="#04110e">
+<meta property="og:title" content="Équipe Meurphy | Studio numérique à Brazzaville">
+<meta property="og:description" content="L'Équipe Meurphy crée des sites, des applications et des services numériques à Brazzaville : Brazza-Market, Lamio Melody et bientôt TakiDoc.">
 <meta property="og:url" content="https://equipe-meurphy.cg/">
 <meta property="og:image" content="https://equipe-meurphy.cg/partage.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -21,14 +18,8 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#projets">Aller aux projets</a>
-<header class="top">
-  <a class="brand" href="#accueil"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 54V10l24 26 24-26v44" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Équipe Meurphy</span></a>
-  <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><a href="#projets">Projets</a><a href="#services">Services</a><a href="#equipe">L'équipe</a><a class="pill" href="#contact">Nous écrire</a></nav>
-</header>
-
-<main>
+<div id="entete"></div>
+<main id="contenu">
 <section class="hero" id="accueil">
   <canvas id="flux" aria-hidden="true"></canvas>
   <div class="hero-text">
@@ -45,7 +36,7 @@
 
   <article class="projet market">
     <div class="texte">
-      <h3>Brazza-Market</h3>
+      <img class="marque" src="images/bm-icone.webp" width="320" height="337" alt="" loading="lazy"><h3>Brazza-Market</h3>
       <p>L'annuaire digital des commerces de Brazzaville. On trouve une boutique par quartier et on parle au vendeur sur WhatsApp. Gratuit, sans commission.</p>
       <a class="btn" href="https://brazza-market.cg" target="_blank" rel="noopener">Visiter Brazza-Market</a>
     </div>
@@ -58,7 +49,7 @@
 
   <article class="projet melody">
     <div class="texte">
-      <h3>Lamio Melody</h3>
+      <img class="marque ronde" src="images/lm-logo.webp" width="420" height="420" alt="" loading="lazy"><h3>Lamio Melody</h3>
       <p>Un nom, un surnom ou une boutique devient une chanson que tout le monde reprend. Écrite pour un seul, chantée par tous.</p>
       <a class="btn" href="https://lamio-melody.onrender.com" target="_blank" rel="noopener">Visiter Lamio Melody</a>
     </div>
@@ -81,17 +72,7 @@
   </article>
 </section>
 
-<section id="services" class="services">
-  <h2>Ce que nous pouvons faire pour vous</h2>
-  <ul>
-    <li><h3>Sites web</h3><p>Vitrine, catalogue ou annuaire, pensés d'abord pour le téléphone.</p></li>
-    <li><h3>Applications web</h3><p>Comptes, recherche, espace vendeur : un outil installable qui travaille pour vous.</p></li>
-    <li><h3>Identité et design</h3><p>Un visage reconnaissable pour votre marque, du logo aux écrans.</p></li>
-    <li><h3>Chansons sur mesure</h3><p>Hymne ou jingle de boutique avec Lamio Melody, dès 1 500 FCFA.</p></li>
-  </ul>
-</section>
-
-<section class="methode">
+<section class="bande"><h2>Ce que nous pouvons faire pour vous</h2><div class="tuiles"><a href="service-sites.html"><h3>Sites web</h3><p>Vitrine, catalogue ou annuaire, pensés d'abord pour le téléphone.</p></a><a href="service-applications.html"><h3>Applications web</h3><p>Comptes, recherche, espace vendeur : un outil qui travaille pour vous.</p></a><a href="service-design.html"><h3>Identité et design</h3><p>Un visage reconnaissable pour votre marque.</p></a><a href="service-chansons.html"><h3>Chansons sur mesure</h3><p>Hymne ou jingle avec Lamio Melody, dès 1 500 FCFA.</p></a></div></section><section class="methode">
   <h2>De votre idée à la mise en ligne</h2>
   <ol>
     <li><h3>On écoute</h3><p>Vous expliquez votre besoin avec vos mots.</p></li>
@@ -101,8 +82,8 @@
   </ol>
 </section>
 
-<section id="equipe" class="equipe">
-  <div class="monogramme" aria-hidden="true">M</div>
+<section class="bande aide-appel"><h2>Besoin d'aide ?</h2><button class="grande-recherche" type="button" data-recherche>Rechercher dans le site et l'aide</button><div class="tuiles"><a href="aide-brazza-market.html"><h3>Brazza-Market</h3><p>Créer sa boutique, contacter un vendeur.</p></a><a href="aide-lamio-melody.html"><h3>Lamio Melody</h3><p>Formules, délais, paiement et vie privée.</p></a><a href="aide-commander.html"><h3>Commander un projet</h3><p>Comment travailler avec nous.</p></a></div></section><section class="bande"><h2>Actualités</h2><article class="actu"><time datetime="2026-12-11">11 décembre 2026</time><h3>Le site de l'Équipe Meurphy ouvre</h3><p>Nos projets, nos services et notre centre d'aide sont réunis à une seule adresse.</p></article><a class="btn ghost" href="actualites.html">Toutes les actualités</a></section><section id="equipe" class="equipe">
+  <img class="portrait" src="images/fondateur.webp" width="800" height="1202" alt="Meurphy TALAMIO, fondateur de l'Équipe Meurphy" loading="lazy">
   <div>
     <h2>L'Équipe Meurphy</h2>
     <p>Nous sommes un studio né à Brazzaville, porté par <strong>Meurphy TALAMIO</strong>. Notre idée est simple : créer ici des services numériques qui répondent à la vie d'ici.</p>
@@ -124,17 +105,10 @@
     <p id="etat" role="status"></p>
   </form>
 </section>
-</main>
 
-<footer><span>© <span id="an">2026</span> Équipe Meurphy</span><span>Brazzaville, République du Congo</span></footer>
+</main>
+<div id="pied"></div>
+<script src="commun.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
-
-
-
-
-https://github.com/talamiomeurphy-jpg/equipe-meurphy
-
-
-
