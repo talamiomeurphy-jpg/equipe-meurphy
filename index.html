@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('pret')},3500)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Équipe Meurphy | Studio numérique à Brazzaville</title>
 <meta name="description" content="L'Équipe Meurphy crée des sites, des applications et des services numériques à Brazzaville : Brazza-Market, Lamio Melody et bientôt TakiDoc.">
@@ -12,6 +13,7 @@
 <meta property="og:url" content="https://equipe-meurphy.cg/">
 <meta property="og:image" content="https://equipe-meurphy.cg/partage.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="polices/unbounded-latin-800.woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Équipe Meurphy","alternateName":["Equipe Meurphy","Equipe M"],"url":"https://equipe-meurphy.cg/","founder":{"@type":"Person","name":"Meurphy TALAMIO"},"address":{"@type":"PostalAddress","addressLocality":"Brazzaville","addressCountry":"CG"},"telephone":"+242065186967","email":"talamiomeurphy@gmail.com"}
@@ -24,55 +26,26 @@
   <canvas id="flux" aria-hidden="true"></canvas>
   <div class="hero-text">
     <h1>Nous donnons vie aux idées de Brazzaville.</h1>
-    <p>L'Équipe Meurphy imagine, dessine et code des plateformes que l'on utilise pour de vrai.</p>
-    <div class="actions"><a class="btn" href="#projets">Voir nos projets</a><a class="btn ghost" href="#contact">Lancer le vôtre</a></div>
+    <p class="rev">L'Équipe Meurphy imagine, dessine et code des plateformes que l'on utilise pour de vrai.</p>
+    <div class="actions rev"><a class="btn" href="#produits">Voir nos projets</a><a class="btn ghost" href="#contact">Lancer le vôtre</a></div>
   </div>
+  <div class="hero-bas rev"><span>Brazzaville, Congo<b id="heure"></b></span><span class="defile">Défiler</span></div>
 </section>
 
-<div class="ruban-cadre"><div class="ruban" aria-hidden="true"><div><span>Sites web</span><i></i><span>Applications</span><i></i><span>Design</span><i></i><span>Chansons sur mesure</span><i></i><span>Brazzaville</span><i></i><span>Sites web</span><i></i><span>Applications</span><i></i><span>Design</span><i></i><span>Chansons sur mesure</span><i></i><span>Brazzaville</span><i></i></div></div></div>
+<div class="ruban-zone"><div class="ruban-cadre" aria-hidden="true"><div class="piste"><span>Sites web</span><i></i><span>Applications</span><i></i><span>Design</span><i></i><span>Chansons sur mesure</span><i></i><span>Brazzaville</span><i></i><span>Sites web</span><i></i><span>Applications</span><i></i><span>Design</span><i></i><span>Chansons sur mesure</span><i></i><span>Brazzaville</span><i></i></div></div></div>
 
-<section id="projets" class="projets">
-  <h2>Ce que nous avons créé</h2>
-
-  <article class="projet market">
-    <div class="texte">
-      <img class="marque" src="images/bm-icone.webp" width="320" height="337" alt="" loading="lazy"><h3>Brazza-Market</h3>
-      <p>L'annuaire digital des commerces de Brazzaville. On trouve une boutique par quartier et on parle au vendeur sur WhatsApp. Fonctions de base gratuites, sans commission.</p>
-      <a class="btn" href="https://brazza-market.cg" target="_blank" rel="noopener">Visiter Brazza-Market</a>
-    </div>
-    <div class="scene">
-      <p class="consigne">Touchez un arrondissement</p>
-      <div class="quartiers" id="quartiers"></div>
-      <p class="resultat" id="resultat" aria-live="polite"></p>
-    </div>
-  </article>
-
-  <article class="projet melody">
-    <div class="texte">
-      <img class="marque ronde" src="images/lm-logo.webp" width="420" height="420" alt="" loading="lazy"><h3>Lamio Melody</h3>
-      <p>Un nom, un surnom ou une boutique devient une chanson que tout le monde reprend. Écrite pour un seul, chantée par tous.</p>
-      <a class="btn" href="https://lamio-melody.onrender.com" target="_blank" rel="noopener">Visiter Lamio Melody</a>
-    </div>
-    <div class="scene">
-      <div class="disque" aria-hidden="true"><b></b></div>
-      <label for="nom">Écrivez un prénom</label>
-      <input id="nom" maxlength="18" placeholder="Merveille" autocomplete="off">
-      <p class="titre-chanson" aria-live="polite">La chanson de <strong id="cible">Merveille</strong></p>
-      <div class="egal" id="egal" aria-hidden="true"></div>
-    </div>
-  </article>
-
-  <article class="projet taki">
-    <div class="texte">
-      <h3>TakiDoc</h3>
-      <p>Un nouveau projet de l'Équipe Meurphy. Bientôt disponible.</p>
-      <a class="btn" href="https://wa.me/242065186967?text=Bonjour%2C%20pr%C3%A9venez-moi%20du%20lancement%20de%20TakiDoc." target="_blank" rel="noopener">Me prévenir au lancement</a>
-    </div>
-    <div class="scene chantier" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><em>Bientôt</em></div>
-  </article>
+<section class="produits" id="produits" aria-label="Nos produits">
+  <canvas id="forme" aria-hidden="true"></canvas>
+  <div class="volet"><h2>Nos produits</h2><p>Ce que nous avons construit, et ce qui arrive.</p><p class="indice">Faites défiler</p></div><div class="volet"><h3>Brazza-Market</h3><p>L'annuaire du commerce local. Les boutiques de Brazzaville, classées par arrondissement et reliées à leurs clients par WhatsApp. Sur le web, Android et Windows.</p><div class="actions"><a class="btn" href="brazza-market.html">Découvrir</a><a class="btn ghost" href="telecharger.html">Télécharger</a></div></div><div class="volet"><h3>Lamio Melody</h3><p>La chanson personnalisée. Un nom, une histoire ou une enseigne devient un titre écrit sur mesure, livré en 24 à 72 heures.</p><div class="actions"><a class="btn" href="lamio-melody.html">Découvrir</a></div></div><div class="volet"><h3>TakiDoc</h3><p>Notre prochain produit. Bientôt disponible.</p><div class="actions"><a class="btn" href="takidoc.html">Voir la page</a></div></div>
+  <ol class="rail" aria-label="Aller à un produit"><li><button type="button" data-i="1">Brazza-Market</button></li><li><button type="button" data-i="2">Lamio Melody</button></li><li><button type="button" data-i="3">TakiDoc</button></li></ol>
 </section>
 
-<section class="bande"><h2>Ce que nous pouvons faire pour vous</h2><div class="tuiles"><a href="service-sites.html"><h3>Sites web</h3><p>Vitrine, catalogue ou annuaire, pensés d'abord pour le téléphone.</p></a><a href="service-applications.html"><h3>Applications web</h3><p>Comptes, recherche, espace vendeur : un outil qui travaille pour vous.</p></a><a href="service-design.html"><h3>Identité et design</h3><p>Un visage reconnaissable pour votre marque.</p></a><a href="service-chansons.html"><h3>Chansons sur mesure</h3><p>Hymne ou jingle avec Lamio Melody, dès 1 500 FCFA.</p></a></div></section><section class="methode">
+<section id="services" class="bande">
+  <h2>Ce que nous pouvons faire pour vous</h2>
+  <div class="lignes"><a class="ligne" href="service-sites.html"><h3>Sites web</h3><p>Vitrine, catalogue ou annuaire, pensés d'abord pour le téléphone.</p></a><a class="ligne" href="service-applications.html"><h3>Applications web</h3><p>Comptes, recherche, espace vendeur : un outil qui travaille pour vous.</p></a><a class="ligne" href="service-design.html"><h3>Identité et design</h3><p>Un visage reconnaissable pour votre marque.</p></a><a class="ligne" href="service-chansons.html"><h3>Chansons sur mesure</h3><p>Hymne ou jingle avec Lamio Melody, dès 1 500 FCFA.</p></a></div>
+</section>
+
+<section class="bande methode">
   <h2>De votre idée à la mise en ligne</h2>
   <ol>
     <li><h3>On écoute</h3><p>Vous expliquez votre besoin avec vos mots.</p></li>
@@ -82,13 +55,25 @@
   </ol>
 </section>
 
-<section class="bande aide-appel"><h2>Besoin d'aide ?</h2><button class="grande-recherche" type="button" data-recherche>Rechercher dans le site et l'aide</button><div class="tuiles"><a href="aide-brazza-market.html"><h3>Brazza-Market</h3><p>Créer sa boutique, contacter un vendeur.</p></a><a href="aide-lamio-melody.html"><h3>Lamio Melody</h3><p>Formules, délais, paiement et vie privée.</p></a><a href="aide-commander.html"><h3>Commander un projet</h3><p>Comment travailler avec nous.</p></a></div></section><section class="bande"><h2>Actualités</h2><article class="actu"><time datetime="2026-12-11">11 décembre 2026</time><h3>Le site de l'Équipe Meurphy ouvre</h3><p>Nos projets, nos services et notre centre d'aide sont réunis à une seule adresse. Brazza-Market y est à télécharger pour Android et Windows.</p></article><a class="btn ghost" href="actualites.html">Toutes les actualités</a></section><section id="equipe" class="equipe">
-  <img class="portrait" src="images/fondateur.webp" width="800" height="1202" alt="Meurphy TALAMIO, fondateur de l'Équipe Meurphy" loading="lazy">
+<section id="equipe" class="equipe">
+  <figure class="portrait-cadre"><img class="portrait" src="images/fondateur.webp" width="800" height="1202" alt="Meurphy TALAMIO, fondateur de l'Équipe Meurphy"></figure>
   <div>
     <h2>L'Équipe Meurphy</h2>
-    <p>Nous transformons des besoins concrets en produits numériques complets, de la première maquette au site en ligne et à l'application installée. Ce que nous lançons, nous le maintenons et le faisons évoluer.</p>
-    <p><strong>Meurphy TALAMIO</strong>, fondateur, propriétaire et développeur full-stack, fixe le cap avec une exigence : une technologie conçue au Congo doit tenir la comparaison avec celle que l'on utilise partout ailleurs.</p>
+    <p class="lead">Nous transformons des besoins concrets en produits numériques complets, de la première maquette au site en ligne et à l'application installée. Ce que nous lançons, nous le maintenons et le faisons évoluer.</p>
+    <p class="lead-2"><strong>Meurphy TALAMIO</strong>, fondateur, propriétaire et développeur full-stack, fixe le cap avec une exigence : une technologie conçue au Congo doit tenir la comparaison avec celle que l'on utilise partout ailleurs.</p>
   </div>
+</section>
+
+<section class="bande aide-appel">
+  <h2>Besoin d'aide ?</h2>
+  <button class="grande-recherche" type="button" data-recherche>Rechercher dans le site et l'aide</button>
+  <div class="tuiles"><a href="aide-brazza-market.html"><h3>Brazza-Market</h3><p>Créer sa boutique, contacter un vendeur.</p></a><a href="aide-lamio-melody.html"><h3>Lamio Melody</h3><p>Formules, délais, paiement et vie privée.</p></a><a href="aide-commander.html"><h3>Commander un projet</h3><p>Comment travailler avec nous.</p></a></div>
+</section>
+
+<section class="bande">
+  <h2>Actualités</h2>
+  <article class="actu"><time datetime="2026-12-11">11 décembre 2026</time><h3>Le site de l'Équipe Meurphy ouvre</h3><p>Nos projets, nos services et notre centre d'aide sont réunis à une seule adresse. Brazza-Market y est à télécharger pour Android et Windows.</p></article>
+  <a class="btn ghost" href="actualites.html">Toutes les actualités</a>
 </section>
 
 <section id="contact" class="contact">
@@ -105,10 +90,13 @@
     <p id="etat" role="status"></p>
   </form>
 </section>
-
 </main>
 <div id="pied"></div>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
 <script src="commun.js"></script>
 <script src="script.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

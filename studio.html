@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('pret')},3500)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Le studio | Équipe Meurphy</title>
 <meta name="description" content="Qui est l'Équipe Meurphy, studio numérique à Brazzaville.">
@@ -19,11 +20,11 @@
 <div id="entete"></div>
 <main id="contenu">
 <header class="tete "><div class="fil"><a href="index.html">Accueil</a><span>/</span></div><h1>Le studio</h1><p>Collectif numérique indépendant, basé à Brazzaville et actif en ligne. Nous concevons, développons et exploitons nos propres plateformes.</p></header><section id="equipe" class="equipe">
-  <img class="portrait" src="images/fondateur.webp" width="800" height="1202" alt="Meurphy TALAMIO, fondateur de l'Équipe Meurphy" loading="lazy">
+  <figure class="portrait-cadre"><img class="portrait" src="images/fondateur.webp" width="800" height="1202" alt="Meurphy TALAMIO, fondateur de l'Équipe Meurphy"></figure>
   <div>
     <h2>L'Équipe Meurphy</h2>
-    <p>Nous transformons des besoins concrets en produits numériques complets, de la première maquette au site en ligne et à l'application installée. Ce que nous lançons, nous le maintenons et le faisons évoluer.</p>
-    <p><strong>Meurphy TALAMIO</strong>, fondateur, propriétaire et développeur full-stack, fixe le cap avec une exigence : une technologie conçue au Congo doit tenir la comparaison avec celle que l'on utilise partout ailleurs.</p>
+    <p class="lead">Nous transformons des besoins concrets en produits numériques complets, de la première maquette au site en ligne et à l'application installée. Ce que nous lançons, nous le maintenons et le faisons évoluer.</p>
+    <p class="lead-2"><strong>Meurphy TALAMIO</strong>, fondateur, propriétaire et développeur full-stack, fixe le cap avec une exigence : une technologie conçue au Congo doit tenir la comparaison avec celle que l'on utilise partout ailleurs.</p>
   </div>
 </section>
 
@@ -32,6 +33,9 @@
 <section class="bande"><h2>Construisons le prochain</h2><p class="appel">Entreprise, commerçant ou porteur de projet : confiez-nous votre produit numérique.</p><a class="btn" href="contact.html">Démarrer un projet</a></section>
 </main>
 <div id="pied"></div>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
 <script src="commun.js"></script>
 <script src="script.js"></script>
 </body>
