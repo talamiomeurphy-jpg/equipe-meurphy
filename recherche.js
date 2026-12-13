@@ -12,7 +12,7 @@ window.INDEX=[
 [
 "Brazza-Market",
 "brazza-market.html",
-"Brazza-Market, l'annuaire digital gratuit des commerces de Brazzaville. "
+"Brazza-Market, l'annuaire des commerces de Brazzaville. "
 ],
 [
 "Lamio Melody",
@@ -31,38 +31,33 @@ window.INDEX=[
 ],
 [
 "Sites web",
-"service-sites.html",
-"Un site clair, rapide et agréable sur téléphone. "
+"services.html#sites",
+"Vitrine, catalogue, annuaire. Un site clair et rapide sur téléphone."
 ],
 [
 "Applications web",
-"service-applications.html",
-"Quand un site ne suffit plus. "
+"services.html#applications",
+"Comptes, recherche, espace de gestion, application Android et Windows."
 ],
 [
 "Identité et design",
-"service-design.html",
-"Pour que l'on vous reconnaisse. "
+"services.html#design",
+"Logo, couleurs, typographie, maquettes."
 ],
 [
 "Chansons sur mesure",
-"service-chansons.html",
-"Avec Lamio Melody. "
+"services.html#chansons",
+"Dédicace et jingle avec Lamio Melody, de 1 500 à 5 000 FCFA."
 ],
 [
 "Le studio",
 "studio.html",
-"Qui est l'Équipe Meurphy, studio numérique à Brazzaville. Meurphy TALAMIO équipe M à propos"
+"Qui est l'Équipe Meurphy, collectif numérique à Brazzaville. Meurphy TALAMIO équipe M à propos"
 ],
 [
 "Actualités",
 "actualites.html",
 "Les nouvelles de l'Équipe Meurphy. "
-],
-[
-"Nous rejoindre",
-"carrieres.html",
-"Rejoindre l'Équipe Meurphy. "
 ],
 [
 "Centre d'aide",

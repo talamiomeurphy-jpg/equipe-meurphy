@@ -137,7 +137,7 @@
         volets.forEach((v, i) => {
           const o = borne(1 - (Math.abs(s - i) - .12) * 3.2);
           v.style.opacity = o; v.style.transform = `translateY(${(i - s) * 60}px)`;
-          v.style.pointerEvents = o > .6 ? 'auto' : 'none'; v.setAttribute('aria-hidden', o < .5 ? 'true' : 'false');
+          v.style.pointerEvents = o > .6 ? 'auto' : 'none'; v.setAttribute('aria-hidden', o < .5 ? 'true' : 'false'); v.inert = o < .5;
         });
         boutons.forEach(b => b.classList.toggle('on', Math.round(s) === +b.dataset.i));
       };

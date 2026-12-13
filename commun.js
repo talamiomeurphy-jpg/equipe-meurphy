@@ -1,12 +1,4 @@
-// En-tête, menus, pied de page, recherche et mouvement : modifiez-les ici, toutes les pages suivent.
-const MENUS = {
-  'Projets': [['Tous les projets','projets.html'],['Brazza-Market','brazza-market.html'],['Lamio Melody','lamio-melody.html'],['Télécharger l\'application','telecharger.html'],['TakiDoc','takidoc.html']],
-  'Services': [['Tous les services','services.html'],['Sites web','service-sites.html'],['Applications web','service-applications.html'],['Identité et design','service-design.html'],['Chansons sur mesure','service-chansons.html']],
-  'Studio': [['Qui sommes-nous','studio.html'],['Actualités','actualites.html'],['Nous rejoindre','carrieres.html']],
-  'Aide': [["Centre d'aide",'aide.html'],['Brazza-Market','aide-brazza-market.html'],['Lamio Melody','aide-lamio-melody.html'],['Commander un projet','aide-commander.html']]
-};
-const liens = l => l.map(([t,h]) => `<a href="${h}">${t}</a>`).join('');
-const LOGO = '<svg viewBox="404 232 446 446" aria-hidden="true"><polygon points="416,282 478,324 478,553 595,628 487,628 416,585" fill="#f4faf8"/><polygon points="500,341 619,438 839,282 839,576 754,628 754,423 619,519 500,438" fill="#14d9a0"/></svg>';
+// Mouvement, menus, recherche. L'en-tête et le pied de page sont écrits dans chaque page (utile pour Google).
 const G = window.gsap, ST = window.ScrollTrigger;
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fin = matchMedia('(pointer: fine)').matches;
@@ -20,15 +12,6 @@ if (G && ST && window.Lenis && fin && !calme) {
   G.ticker.add(t => lenis.raf(t * 1000));
   G.ticker.lagSmoothing(0);
 }
-
-document.getElementById('entete').innerHTML = `<a class="skip" href="${location.pathname}#contenu">Aller au contenu</a>
-<header class="top"><a class="brand" href="index.html">${LOGO}<span>Équipe Meurphy</span></a>
-<nav id="nav">${Object.entries(MENUS).map(([n,l]) => `<div class="menu"><button type="button" aria-expanded="false">${n}</button><div>${liens(l)}</div></div>`).join('')}<a class="pill" href="contact.html">Nous écrire</a></nav>
-<div class="outils"><button type="button" data-recherche>Rechercher</button><button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button></div></header>`;
-document.getElementById('pied').innerHTML = `<footer><div class="fcols">${Object.entries(MENUS).map(([n,l]) => `<div><h3>${n}</h3>${liens(l)}</div>`).join('')}</div>
-<p class="fbas"><span>© ${new Date().getFullYear()} Équipe Meurphy, Brazzaville</span><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="contact.html">Contact</a></p>
-<div class="mot-geant" aria-hidden="true">Équipe Meurphy</div></footer>
-<dialog id="dlg" aria-label="Recherche"><div><input id="q" type="search" placeholder="Que cherchez-vous ?" aria-label="Que cherchez-vous ?"><button type="button" id="fermer">Fermer</button></div><ul id="liste"></ul></dialog>`;
 
 const top_ = document.querySelector('.top'), nav = document.getElementById('nav'), burger = document.querySelector('.burger');
 const fond = () => top_.classList.toggle('pleine', scrollY > 30 || nav.classList.contains('ouvert') || !document.querySelector('.hero'));
